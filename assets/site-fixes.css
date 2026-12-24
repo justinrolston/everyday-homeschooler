@@ -35,3 +35,6 @@ main img, .summary-thumbnail-image, img.loaded, img[data-loader] { opacity: 1 !i
 }
 .sqs-gallery-design-autogrid .summary-thumbnail.img-wrapper { padding-bottom: 100%; height: 0; }
 .sqs-gallery-design-autogrid .summary-title { margin-top: .6em; }
+
+/* 404 page */
+.eh-404{max-width:720px;margin:0 auto;padding:220px 24px 120px;text-align:center}

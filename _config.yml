@@ -1,5 +1,6 @@
 title: Everyday Homeschooler
 url: https://www.everydayhomeschooler.com
+share_image: /assets/img/326de9e9-EH-Logo-BW.png
 include: [_pages]
 exclude: [scripts, README.md, Gemfile, Gemfile.lock, vendor]
 plugins:

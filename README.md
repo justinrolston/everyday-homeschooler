@@ -10,12 +10,13 @@ Static copy of everydayhomeschooler.com, moved off Squarespace. It's built with 
 - `assets/css`: Squarespace's site, theme and component CSS, saved locally. `assets/site-fixes.css` overrides the parts that relied on Squarespace's JavaScript.
 - `assets/js/site.js`: a small replacement for the Squarespace runtime (mobile menu, nav chevrons, accordions, YouTube embeds).
 - `assets/img`, `assets/fonts`: every image and font the site used.
+- `_pages/redirects`: old URLs that now forward elsewhere (old shop pages go to the Teachers Pay Teachers store).
 - `s/`: downloadable recipe-card PDFs, at their original `/s/...` URLs.
 - `scripts/mirror.py`: the one-time scraper that produced all of this. Running it again overwrites hand edits.
 
 ## Not migrated (on purpose)
 
-- **Shop**: moving to another platform. Nav links removed; homepage shop sections hidden.
+- **Shop**: now on Teachers Pay Teachers. The menu and homepage shop sections link there.
 - **Contact / Request a Consultation forms**: the pages show a placeholder. Decide later between Formspree, a Google Form or a mailto link (search for `eh-form-placeholder`).
 - **Sarah's blog, sidebar, example pages**: dropped.
 - **Justin's blog** (`/justins-blog`): kept as an archive. It isn't linked anywhere, it's left out of the sitemap, and it's marked `noindex`.
