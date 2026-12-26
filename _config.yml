@@ -4,8 +4,8 @@ share_image: /assets/img/326de9e9-EH-Logo-BW.png
 # Formspree form ID (the part after formspree.io/f/). The contact form stays off until this is set.
 formspree_id: xrpkrywz
 adsense_client: ca-pub-1163302158311223
-# Set to true to bring Recipes back to the menu. The recipe pages stay online either way.
-show_recipes_menu: false
+# Set to true to bring recipes back to the menu, homepage, About pages and 404 page. The recipe pages stay online either way.
+show_recipes: false
 include: [_pages]
 exclude: [scripts, README.md, Gemfile, Gemfile.lock, vendor]
 plugins:
