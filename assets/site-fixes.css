@@ -45,3 +45,6 @@ main img, .summary-thumbnail-image, img.loaded, img[data-loader] { opacity: 1 !i
 .eh-form button { margin-top: 1.5em; cursor: pointer; }
 .eh-form button[disabled] { opacity: .5; cursor: not-allowed; }
 .eh-form .eh-form-trap { position: absolute; left: -9999px; width: 1px; }
+
+/* Collapse ad spots Google leaves empty */
+ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }

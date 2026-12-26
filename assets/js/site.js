@@ -97,3 +97,8 @@ document.querySelectorAll('.sqs-video-wrapper[data-html]').forEach(function (w) 
       .then(function () { button.disabled = false; });
   });
 })();
+
+// AdSense: fill each ad spot placed in the page
+document.querySelectorAll('ins.adsbygoogle').forEach(function () {
+  try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+});

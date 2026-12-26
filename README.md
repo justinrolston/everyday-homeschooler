@@ -21,6 +21,10 @@ Static copy of everydayhomeschooler.com, moved off Squarespace. It's built with 
 - **Sarah's blog, sidebar, example pages**: dropped.
 - **Justin's blog** (`/justins-blog`): kept as an archive. It isn't linked anywhere, it's left out of the sitemap, and it's marked `noindex`.
 
+## Ads
+
+Google AdSense loads on every page except the 404 page and Justin's blog. Ad spots are the `<ins class="adsbygoogle">` tags in the pages; `ads.txt` must stay at the root. Ads only fill on the domain AdSense has approved (everydayhomeschooler.com), so the preview site shows none.
+
 ## Local preview
 
 ```bash
