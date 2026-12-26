@@ -1,0 +1,23 @@
+<form class="eh-form" id="contact-form"{% if site.formspree_id %} action="https://formspree.io/f/{{ site.formspree_id }}" method="POST"{% endif %}>
+  <p>Looking for homeschool advice, encouragement, or help navigating curriculum choices? Choose “Request a consultation” below to set up an in person or video chat appointment.</p>
+  <label for="eh-topic">What is this about?</label>
+  <select id="eh-topic" name="topic" required>
+    <option value="">Choose one</option>
+    <option value="Question or comment">Question or comment</option>
+    <option value="Request a consultation">Request a consultation</option>
+    <option value="Collaboration or business">Collaboration or business</option>
+    <option value="Prayer request">Prayer request</option>
+  </select>
+  <label for="eh-name">Name</label>
+  <input id="eh-name" name="name" type="text" autocomplete="name" required>
+  <label for="eh-email">Email</label>
+  <input id="eh-email" name="email" type="email" autocomplete="email" required>
+  <label for="eh-phone">Phone (optional)</label>
+  <input id="eh-phone" name="phone" type="tel" autocomplete="tel">
+  <label for="eh-message">Message</label>
+  <textarea id="eh-message" name="message" rows="6" required></textarea>
+  <input type="hidden" name="_subject" value="New message from everydayhomeschooler.com">
+  <input class="eh-form-trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button type="submit" class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element"{% unless site.formspree_id %} disabled{% endunless %}>Send</button>
+  <p class="eh-form-status" role="status">{% unless site.formspree_id %}This form isn't turned on yet. Check back soon!{% endunless %}</p>
+</form>

@@ -1,6 +1,8 @@
 title: Everyday Homeschooler
 url: https://www.everydayhomeschooler.com
 share_image: /assets/img/326de9e9-EH-Logo-BW.png
+# Formspree form ID (the part after formspree.io/f/). The contact form stays off until this is set.
+formspree_id:
 include: [_pages]
 exclude: [scripts, README.md, Gemfile, Gemfile.lock, vendor]
 plugins:

@@ -17,7 +17,7 @@ Static copy of everydayhomeschooler.com, moved off Squarespace. It's built with 
 ## Not migrated (on purpose)
 
 - **Shop**: now on Teachers Pay Teachers. The menu and homepage shop sections link there.
-- **Contact / Request a Consultation forms**: the pages show a placeholder. Decide later between Formspree, a Google Form or a mailto link (search for `eh-form-placeholder`).
+- **Contact / Request a Consultation forms**: combined into one form on `/contact-us` (`_includes/contact-form.html`). `/request-a-consultation` forwards there. Set `formspree_id` in `_config.yml` to turn it on.
 - **Sarah's blog, sidebar, example pages**: dropped.
 - **Justin's blog** (`/justins-blog`): kept as an archive. It isn't linked anywhere, it's left out of the sitemap, and it's marked `noindex`.
 

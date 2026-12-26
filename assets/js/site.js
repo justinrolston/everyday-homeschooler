@@ -75,3 +75,25 @@ document.querySelectorAll('.sqs-video-wrapper[data-html]').forEach(function (w) 
   w.innerHTML = '';
   w.appendChild(holder);
 });
+
+// Contact form: preselect the topic from the URL and send without leaving the page
+(function () {
+  var form = document.getElementById('contact-form');
+  if (!form) return;
+  if (new URLSearchParams(location.search).get('topic') === 'consultation') form.elements.topic.value = 'Request a consultation';
+  var status = form.querySelector('.eh-form-status'), button = form.querySelector('button');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.getAttribute('action')) return;
+    button.disabled = true;
+    status.textContent = 'Sending…';
+    fetch(form.getAttribute('action'), { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        form.reset();
+        status.textContent = 'Thank you! Your message has been sent.';
+      })
+      .catch(function () { status.textContent = 'Sorry, that didn\'t send. Please try again in a moment.'; })
+      .then(function () { button.disabled = false; });
+  });
+})();
