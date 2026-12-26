@@ -48,3 +48,8 @@ main img, .summary-thumbnail-image, img.loaded, img[data-loader] { opacity: 1 !i
 
 /* Collapse ad spots Google leaves empty */
 ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
+
+/* Homepage cards: darker icons, text and buttons for readability */
+section[data-section-id="664e410b1cf60c62323d47c0"] .sqs-block-image img { filter: invert(1) brightness(3.4) invert(1); }
+section[data-section-id="664e410b1cf60c62323d47c0"] a.sqs-block-button-element { color: #4a4746 !important; border-color: #4a4746 !important; }
+section[data-section-id="664e410b1cf60c62323d47c0"] a.sqs-block-button-element:hover { background: #4a4746 !important; color: #fff !important; }
