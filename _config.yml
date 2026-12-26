@@ -6,6 +6,8 @@ formspree_id: xrpkrywz
 adsense_client: ca-pub-1163302158311223
 # Set to true to bring recipes back to the menu, homepage, About pages and 404 page. The recipe pages stay online either way.
 show_recipes: false
+# Set to true to bring Reviews and Book Baskets back to the Homeschool menu. The pages stay online either way.
+show_reviews_and_baskets: false
 include: [_pages]
 exclude: [scripts, README.md, Gemfile, Gemfile.lock, vendor]
 plugins:

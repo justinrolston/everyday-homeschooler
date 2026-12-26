@@ -401,20 +401,20 @@
                 </span>
 </a>
 </div>
-<div class="header-nav-folder-item">
+{% if site.show_reviews_and_baskets %}<div class="header-nav-folder-item">
 <a href="/reviews">
 <span class="header-nav-folder-item-content">
                   Curriculum Reviews
                 </span>
 </a>
-</div>
-<div class="header-nav-folder-item">
+</div>{% endif %}
+{% if site.show_reviews_and_baskets %}<div class="header-nav-folder-item">
 <a href="/book-baskets">
 <span class="header-nav-folder-item-content">
                   Book Baskets
                 </span>
 </a>
-</div>
+</div>{% endif %}
 </div>
 </div>
 {% if site.show_recipes %}<div class="header-nav-item header-nav-item--folder">
@@ -624,20 +624,20 @@
                 </span>
 </a>
 </div>
-<div class="header-nav-folder-item">
+{% if site.show_reviews_and_baskets %}<div class="header-nav-folder-item">
 <a href="/reviews">
 <span class="header-nav-folder-item-content">
                   Curriculum Reviews
                 </span>
 </a>
-</div>
-<div class="header-nav-folder-item">
+</div>{% endif %}
+{% if site.show_reviews_and_baskets %}<div class="header-nav-folder-item">
 <a href="/book-baskets">
 <span class="header-nav-folder-item-content">
                   Book Baskets
                 </span>
 </a>
-</div>
+</div>{% endif %}
 </div>
 </div>
 {% if site.show_recipes %}<div class="header-nav-item header-nav-item--folder">
@@ -1032,20 +1032,20 @@
                       </div>
 </a>
 </div>
-<div class="container header-menu-nav-item">
+{% if site.show_reviews_and_baskets %}<div class="container header-menu-nav-item">
 <a href="/reviews">
 <div class="header-menu-nav-item-content">
                         Curriculum Reviews
                       </div>
 </a>
-</div>
-<div class="container header-menu-nav-item">
+</div>{% endif %}
+{% if site.show_reviews_and_baskets %}<div class="container header-menu-nav-item">
 <a href="/book-baskets">
 <div class="header-menu-nav-item-content">
                         Book Baskets
                       </div>
 </a>
-</div>
+</div>{% endif %}
 </div>
 </div>
 {% if site.show_recipes %}<div class="container header-menu-nav-item">
